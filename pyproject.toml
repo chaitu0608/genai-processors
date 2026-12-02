@@ -42,7 +42,7 @@ dependencies = [
     "pypdfium2>=4.30.0",
     "shortuuid>=1.0.0",
     "xxhash>=3.0.0",
-    "mcp>=1.26.0,<2",
+    "mcp>=1.26.0,<2",  # Agent Stack copy: capped below 2.0 (mcp 2.x renamed isError). See CHANGES-FROM-UPSTREAM.md.
     "sqlalchemy>=2.0.0",
     "webrtcvad>=2.0.10",
 ]
