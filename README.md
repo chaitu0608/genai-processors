@@ -1,3 +1,6 @@
+> **Maintained by [Chaitanya Dhamdhere](https://github.com/chaitu0608)** as part of [Agent Stack](https://github.com/chaitu0608/agent-stack).
+> Swarm guide: [AGENT-STACK.md](AGENT-STACK.md) · Upstream: [google-gemini/genai-processors](https://github.com/google-gemini/genai-processors) · License: Apache-2.0
+
 # GenAI Processors Library 📚
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
